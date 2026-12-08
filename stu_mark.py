@@ -1,7 +1,7 @@
 class Student:
     def __init__(self, name, marks):
         self.name = name
-        # Invalid marks ah handle pannu
+        
         try:
             marks = int(marks)
             if marks < 0 or marks > 100:
@@ -33,14 +33,13 @@ class Student:
         else:
             print(f"Name: {self.name} | Marks: {self.marks} | Grade: {self.calculate_grade()}")
 
-# Extension: Pala students ah list la store pannu
 students = [
     Student("Bindhu", 95),
     Student("Priya", 82),
     Student("Kavin", 65),
     Student("Ram", 40),
-    Student("Divya", 120),  # Invalid - test ku
-    Student("Anu", "abc"),  # Invalid - test ku
+    Student("Divya", 120),
+    Student("Anu", "abc"),
 ]
 
 print("--- Student Results ---")
