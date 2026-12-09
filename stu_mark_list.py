@@ -1,7 +1,6 @@
 class Student:
     def __init__(self, name, marks):
         self.name = name
-        
         try:
             marks = int(marks)
             if marks < 0 or marks > 100:
@@ -17,7 +16,6 @@ class Student:
     def calculate_grade(self):
         if self.marks is None:
             return "No Grade - Invalid Marks"
-
         if 90 <= self.marks <= 100:
             return "A"
         elif 75 <= self.marks <= 89:
